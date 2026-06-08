@@ -1,0 +1,252 @@
+[
+  {
+    "id": "facility_1",
+    "name": "Marina Bay Climbing Gym",
+    "type": "climbing_wall",
+    "location": "1 Marina Boulevard, Singapore",
+    "coordinates": "1.2867,103.8629",
+    "amenities": "Locker rooms, Shower, Equipment rental, Cafe",
+    "sports_available": "Rock climbing, Bouldering, Rope climbing",
+    "image": "https://images.unsplash.com/photo-1545899534-2f3f809da615?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_2",
+    "name": "Sentosa Adventure Park",
+    "type": "adventure_center",
+    "location": "10 Sentosa Gateway, Singapore",
+    "coordinates": "1.2490,103.8303",
+    "amenities": "Parking, Food court, First aid, Equipment rental",
+    "sports_available": "Skateboarding, BMX, Parkour, Rock climbing",
+    "image": "https://images.unsplash.com/photo-1519046904884-53103b34b206?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_3",
+    "name": "East Coast Watersports Centre",
+    "type": "water_center",
+    "location": "East Coast Parkway, Singapore",
+    "coordinates": "1.3038,103.9065",
+    "amenities": "Lifeguards, Changing rooms, Rentals, Restaurant",
+    "sports_available": "Kayaking, Windsurfing, Paddleboarding, Swimming",
+    "image": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_4",
+    "name": "Bishan Sports Park",
+    "type": "park",
+    "location": "Bishan Road, Singapore",
+    "coordinates": "1.3526,103.8398",
+    "amenities": "Free parking, BBQ pits, Playground, Toilet facilities",
+    "sports_available": "Skateboarding, Parkour, Basketball, Badminton",
+    "image": "https://images.unsplash.com/photo-1520608760471-d3d67c8c5785?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_5",
+    "name": "Changi Gym & Fitness",
+    "type": "gym",
+    "location": "Changi Business Park, Singapore",
+    "coordinates": "1.3710,103.9867",
+    "amenities": "Gym equipment, Swimming pool, Sauna, Personal trainers",
+    "sports_available": "Weight training, Cardio, Swimming, Yoga",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_6",
+    "name": "Bukit Timah Nature Reserve",
+    "type": "park",
+    "location": "177 Hindhede Drive, Singapore",
+    "coordinates": "1.3521,103.8181",
+    "amenities": "Visitor centre, Toilet facilities, Hiking trails, Viewpoint",
+    "sports_available": "Hiking, Trail running, Mountain biking",
+    "image": "https://images.unsplash.com/photo-1551632786-de41f16a85f5?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_7",
+    "name": "Kranji Equestrian Centre",
+    "type": "adventure_center",
+    "location": "Kranji Lane, Singapore",
+    "coordinates": "1.3825,103.7467",
+    "amenities": "Horse stables, Training arena, Cafe, Parking",
+    "sports_available": "Horse riding, Equestrian training",
+    "image": "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_8",
+    "name": "OCBC Aquatic Centre",
+    "type": "water_center",
+    "location": "2 Stadium Lane, Singapore",
+    "coordinates": "1.3037,103.8615",
+    "amenities": "Olympic pools, Diving facilities, Cafe, Locker rooms",
+    "sports_available": "Swimming, Diving, Water polo",
+    "image": "https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_9",
+    "name": "Jurong BMX Track",
+    "type": "adventure_center",
+    "location": "Boon Lay Way, Singapore",
+    "coordinates": "1.3486,103.7275",
+    "amenities": "Track facilities, Rental shop, Medical clinic, Parking",
+    "sports_available": "BMX racing, BMX tricks, Cycling lessons",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_10",
+    "name": "Sembawang Watersports Hub",
+    "type": "water_center",
+    "location": "Sembawang Beach, Singapore",
+    "coordinates": "1.4456,103.8267",
+    "amenities": "Board rentals, Lessons, Beach bar, Changing facilities",
+    "sports_available": "Windsurfing, Kayaking, Swimming, Stand-up paddling",
+    "image": "https://images.unsplash.com/photo-1587280591945-2e1499881577?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_11",
+    "name": "West Coast Climbing Center",
+    "type": "climbing_wall",
+    "location": "West Coast Road, Singapore",
+    "coordinates": "1.3200,103.7600",
+    "amenities": "Modern walls, Chalk shop, Cafe, Safety mats",
+    "sports_available": "Bouldering, Rope climbing, Lead climbing",
+    "image": "https://images.unsplash.com/photo-1544710278-ca5e3af2d4d7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_12",
+    "name": "Pulau Ubin Bike Park",
+    "type": "park",
+    "location": "Pulau Ubin, Singapore",
+    "coordinates": "1.3996,103.9525",
+    "amenities": "Trail maps, Repair station, Picnic area, Parking",
+    "sports_available": "Mountain biking, Trail running, Hiking",
+    "image": "https://images.unsplash.com/photo-1544536059-5e93fde35867?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_13",
+    "name": "Coney Island Nature Walk",
+    "type": "park",
+    "location": "Coney Island Drive, Singapore",
+    "coordinates": "1.3968,103.7747",
+    "amenities": "Walking trails, Toilet facilities, Picnic areas, Views",
+    "sports_available": "Trail running, Hiking, Nature photography",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_14",
+    "name": "Marina Reservoir Sailing Club",
+    "type": "water_center",
+    "location": "Marina Gardens Drive, Singapore",
+    "coordinates": "1.2942,103.8470",
+    "amenities": "Boat launch, Clubhouse, Equipment storage, Cafe",
+    "sports_available": "Sailing, Kayaking, Windsurfing, Paddleboarding",
+    "image": "https://images.unsplash.com/photo-1494521153087-f6ef3a4e63f2?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_15",
+    "name": "Ang Mo Kio Disc Golf Course",
+    "type": "park",
+    "location": "Ang Mo Kio Avenue 1, Singapore",
+    "coordinates": "1.3696,103.8464",
+    "amenities": "18-hole course, Free play, Shelters, Parking",
+    "sports_available": "Disc golf, Casual play, Family activities",
+    "image": "https://images.unsplash.com/photo-1599474968241-8eca63d09c29?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_16",
+    "name": "Downtown East Adventure Zone",
+    "type": "adventure_center",
+    "location": "Downtown East, Singapore",
+    "coordinates": "1.3040,103.8980",
+    "amenities": "Zip-lining, Rope courses, Instructors, Safety gear",
+    "sports_available": "Zip-lining, Rope climbing, Adventure courses",
+    "image": "https://images.unsplash.com/photo-1537395604757-b87b44659494?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_17",
+    "name": "Kallang Wave Surf Club",
+    "type": "water_center",
+    "location": "Kallang Sector, Singapore",
+    "coordinates": "1.3099,103.8644",
+    "amenities": "Artificial wave, Board rentals, Cafe, Lessons",
+    "sports_available": "Surfing, Wave riding, Swimming",
+    "image": "https://images.unsplash.com/photo-1568193097880-e32caa9a5a47?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_18",
+    "name": "Mount Faber Fitness Park",
+    "type": "park",
+    "location": "Mount Faber, Singapore",
+    "coordinates": "1.2730,103.8212",
+    "amenities": "Outdoor gym equipment, Scenic views, Parking, Trail access",
+    "sports_available": "Outdoor fitness, Strength training, Trail running",
+    "image": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_19",
+    "name": "Bedok Reservoir Water Sports",
+    "type": "water_center",
+    "location": "Bedok Reservoir Road, Singapore",
+    "coordinates": "1.3245,103.9294",
+    "amenities": "Paddle rentals, Lessons, Picnic areas, Parking",
+    "sports_available": "Stand-up paddling, Kayaking, Sailing",
+    "image": "https://images.unsplash.com/photo-1505573992519-c3110ca3fdf7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_20",
+    "name": "Sentosa Island Trails",
+    "type": "park",
+    "location": "Sentosa Island, Singapore",
+    "coordinates": "1.2490,103.8303",
+    "amenities": "Multiple trails, Visitor center, Cafes, Parking",
+    "sports_available": "Walking, Hiking, Trail running, Cycling",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_21",
+    "name": "Pasir Ris Skate Park",
+    "type": "park",
+    "location": "Pasir Ris Park, Singapore",
+    "coordinates": "1.3835,103.9558",
+    "amenities": "Skating areas, Rental shops, Cafe, First aid",
+    "sports_available": "Skateboarding, Inline skating, BMX",
+    "image": "https://images.unsplash.com/photo-1535223289827-42f1b9fccb3e?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_22",
+    "name": "Sembawang Eco Trail",
+    "type": "park",
+    "location": "Sembawang Park, Singapore",
+    "coordinates": "1.4456,103.8267",
+    "amenities": "Nature trail, Binoculars rental, Interpretive signs, Parking",
+    "sports_available": "Nature walking, Birdwatching, Photography",
+    "image": "https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_23",
+    "name": "Tanglin Barracks Sports Centre",
+    "type": "gym",
+    "location": "Tanglin Barracks, Singapore",
+    "coordinates": "1.3149,103.8208",
+    "amenities": "Archery range, Equipment rental, Pro shop, Cafe",
+    "sports_available": "Archery, Shooting sports, Training",
+    "image": "https://images.unsplash.com/photo-1617348722714-92581e67e5d7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_24",
+    "name": "Pulau Semakau Beach Club",
+    "type": "water_center",
+    "location": "Pulau Semakau, Singapore",
+    "coordinates": "1.2214,103.7558",
+    "amenities": "Beach volleyball courts, Showers, Food stall, Parking",
+    "sports_available": "Beach volleyball, Swimming, Beach games",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "facility_25",
+    "name": "Tampines Quarry Trail",
+    "type": "park",
+    "location": "Tampines Quarry, Singapore",
+    "coordinates": "1.3487,103.9458",
+    "amenities": "Scenic trail, Rest areas, Information center, Parking",
+    "sports_available": "Hiking, Trail running, Nature exploration",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=400&fit=crop"
+  }
+]

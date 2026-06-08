@@ -1,0 +1,120 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  font-family: "Outfit", sans-serif;
+  overflow-x: clip;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  :root {
+    --background: 45 30% 96%;        /* cream */
+    --foreground: 150 15% 8%;        /* deep forest charcoal */
+    
+    --card: 45 20% 98%;
+    --card-foreground: 150 15% 8%;
+    
+    --popover: 45 20% 98%;
+    --popover-foreground: 150 15% 8%;
+    
+    --primary: 152 60% 32%;          /* deep forest green */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 45 20% 91%;
+    --secondary-foreground: 150 15% 15%;
+    
+    --muted: 45 20% 91%;
+    --muted-foreground: 150 10% 42%;
+    
+    --accent: 152 60% 32%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 45 15% 86%;
+    --input: 45 15% 86%;
+    --ring: 152 60% 32%;
+    
+    --radius: 0.75rem;
+    
+    --chart-1: 152 60% 32%;          /* forest green */
+    --chart-2: 88 50% 45%;           /* olive green */
+    --chart-3: 45 80% 55%;           /* warm amber */
+    --chart-4: 25 70% 45%;           /* earthy brown */
+    --chart-5: 150 10% 50%;          /* muted sage */
+    
+    --sidebar-background: 45 30% 96%;
+    --sidebar-foreground: 150 15% 8%;
+    --sidebar-primary: 152 60% 32%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 45 20% 91%;
+    --sidebar-accent-foreground: 150 15% 15%;
+    --sidebar-border: 45 15% 86%;
+    --sidebar-ring: 152 60% 32%;
+  }
+  
+  .dark {
+    --background: 150 15% 6%;        /* deep forest black */
+    --foreground: 45 30% 93%;        /* warm cream white */
+    
+    --card: 150 15% 10%;
+    --card-foreground: 45 30% 93%;
+    
+    --popover: 150 15% 10%;
+    --popover-foreground: 45 30% 93%;
+    
+    --primary: 152 55% 42%;          /* lighter green for dark bg */
+    --primary-foreground: 0 0% 100%;
+    
+    --secondary: 150 15% 15%;
+    --secondary-foreground: 45 30% 93%;
+    
+    --muted: 150 15% 15%;
+    --muted-foreground: 150 10% 55%;
+    
+    --accent: 152 55% 42%;
+    --accent-foreground: 0 0% 100%;
+    
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    
+    --border: 150 15% 18%;
+    --input: 150 15% 18%;
+    --ring: 152 55% 42%;
+    
+    --sidebar-background: 150 15% 6%;
+    --sidebar-foreground: 45 30% 93%;
+    --sidebar-primary: 152 55% 42%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 150 15% 15%;
+    --sidebar-accent-foreground: 45 30% 93%;
+    --sidebar-border: 150 15% 18%;
+    --sidebar-ring: 152 55% 42%;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .transition-smooth {
+    transition: all 0.3s ease;
+  }
+  
+  .gradient-primary {
+    background: linear-gradient(135deg, hsl(var(--primary)) 0%, hsl(var(--accent)) 100%);
+  }
+  
+  .gradient-card {
+    background: linear-gradient(135deg, hsl(var(--card)) 0%, hsl(var(--muted)) 100%);
+  }
+}

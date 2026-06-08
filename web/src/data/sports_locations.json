@@ -1,0 +1,252 @@
+[
+  {
+    "id": "sport_1",
+    "name": "Marina Bay Rock Climbing",
+    "description": "Indoor climbing gym with routes for all levels",
+    "category": "urban",
+    "difficulty": "beginner",
+    "coordinates": "1.2867,103.8629",
+    "equipment": "climbing shoes, harness, rope",
+    "image": "https://images.unsplash.com/photo-1522163182402-834ff0ff4b11?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_2",
+    "name": "Sentosa Skateboard Park",
+    "description": "Popular skateboarding destination with various ramps",
+    "category": "urban",
+    "difficulty": "intermediate",
+    "coordinates": "1.2490,103.8303",
+    "equipment": "skateboard, protective gear",
+    "image": "https://images.unsplash.com/photo-1494618666747-6f9a81c006d5?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_3",
+    "name": "East Coast Kayaking",
+    "description": "Beginner-friendly kayaking spot",
+    "category": "water",
+    "difficulty": "beginner",
+    "coordinates": "1.3038,103.9065",
+    "equipment": "kayak, life jacket, paddle",
+    "image": "https://images.unsplash.com/photo-1439405326854-014607f694d7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_4",
+    "name": "Macritchie Mountain Biking Trail",
+    "description": "Challenging mountain biking trails",
+    "category": "outdoor",
+    "difficulty": "advanced",
+    "coordinates": "1.3441,103.8377",
+    "equipment": "mountain bike, helmet, gloves",
+    "image": "https://images.unsplash.com/photo-1544536059-5e93fde35867?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_5",
+    "name": "Changi Beach Swimming",
+    "description": "Safe swimming area with facilities",
+    "category": "water",
+    "difficulty": "beginner",
+    "coordinates": "1.3710,103.9867",
+    "equipment": "swimsuit, goggles",
+    "image": "https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_6",
+    "name": "Bishan Park Parkour Zone",
+    "description": "Urban parkour training area",
+    "category": "urban",
+    "difficulty": "intermediate",
+    "coordinates": "1.3526,103.8398",
+    "equipment": "athletic shoes, comfortable clothing",
+    "image": "https://images.unsplash.com/photo-1571902933382-edd2e100d978?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_7",
+    "name": "Bukit Timah Hiking Trail",
+    "description": "Scenic hiking with panoramic views",
+    "category": "outdoor",
+    "difficulty": "intermediate",
+    "coordinates": "1.3521,103.8181",
+    "equipment": "hiking shoes, water bottle, backpack",
+    "image": "https://images.unsplash.com/photo-1551632786-de41f16a85f5?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_8",
+    "name": "Kranji Equestrian Centre",
+    "description": "Horse riding lessons and trails",
+    "category": "outdoor",
+    "difficulty": "beginner",
+    "coordinates": "1.3825,103.7467",
+    "equipment": "riding boots, helmet, riding attire",
+    "image": "https://images.unsplash.com/photo-1553284965-83fd3e82fa5a?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_9",
+    "name": "Jurong BMX Track",
+    "description": "Dedicated BMX racing and stunt track",
+    "category": "urban",
+    "difficulty": "advanced",
+    "coordinates": "1.3486,103.7275",
+    "equipment": "BMX bike, protective gear, helmet",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_10",
+    "name": "Sembawang Beach Windsurfing",
+    "description": "Popular windsurfing spot with rental facilities",
+    "category": "water",
+    "difficulty": "intermediate",
+    "coordinates": "1.4456,103.8267",
+    "equipment": "windsurfing board, sail, harness",
+    "image": "https://images.unsplash.com/photo-1587280591945-2e1499881577?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_11",
+    "name": "West Coast Indoor Bouldering",
+    "description": "State-of-the-art bouldering gym",
+    "category": "urban",
+    "difficulty": "intermediate",
+    "coordinates": "1.3200,103.7600",
+    "equipment": "climbing shoes, chalk bag",
+    "image": "https://images.unsplash.com/photo-1544710278-ca5e3af2d4d7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_12",
+    "name": "Pulau Ubin Mountain Biking",
+    "description": "Scenic trails through island terrain",
+    "category": "outdoor",
+    "difficulty": "intermediate",
+    "coordinates": "1.3996,103.9525",
+    "equipment": "mountain bike, helmet, water",
+    "image": "https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_13",
+    "name": "Coney Island Trail Running",
+    "description": "Beautiful coastal trail running paths",
+    "category": "outdoor",
+    "difficulty": "beginner",
+    "coordinates": "1.3968,103.7747",
+    "equipment": "running shoes, athletic wear",
+    "image": "https://images.unsplash.com/photo-1505228395891-9a51e7e86e81?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_14",
+    "name": "Marina Reservoir Sailing",
+    "description": "Peaceful sailing on calm waters",
+    "category": "water",
+    "difficulty": "intermediate",
+    "coordinates": "1.2942,103.8470",
+    "equipment": "sailboat, life jacket, navigation tools",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_15",
+    "name": "Ang Mo Kio Disc Golf",
+    "description": "Outdoor disc golf course in the park",
+    "category": "outdoor",
+    "difficulty": "beginner",
+    "coordinates": "1.3696,103.8464",
+    "equipment": "flying disc, comfortable shoes",
+    "image": "https://images.unsplash.com/photo-1599474968241-8eca63d09c29?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_16",
+    "name": "Downtown East Adventure Park",
+    "description": "Zip-lining and rope courses",
+    "category": "urban",
+    "difficulty": "advanced",
+    "coordinates": "1.3040,103.8980",
+    "equipment": "harness, helmet, safety gear",
+    "image": "https://images.unsplash.com/photo-1537395604757-b87b44659494?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_17",
+    "name": "Kallang Wave Surf Club",
+    "description": "Artificial wave surfing facility",
+    "category": "water",
+    "difficulty": "beginner",
+    "coordinates": "1.3099,103.8644",
+    "equipment": "surfboard, swimsuit, rash guard",
+    "image": "https://images.unsplash.com/photo-1568193097880-e32caa9a5a47?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_18",
+    "name": "Mount Faber Outdoor Gym",
+    "description": "Outdoor fitness workout area",
+    "category": "urban",
+    "difficulty": "beginner",
+    "coordinates": "1.2730,103.8212",
+    "equipment": "athletic wear, resistance bands",
+    "image": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_19",
+    "name": "Bedok Reservoir Stand-Up Paddling",
+    "description": "Beginner-friendly paddling on calm reservoir",
+    "category": "water",
+    "difficulty": "beginner",
+    "coordinates": "1.3245,103.9294",
+    "equipment": "paddleboard, paddle, life jacket",
+    "image": "https://images.unsplash.com/photo-1505573992519-c3110ca3fdf7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_20",
+    "name": "Sentosa Island Trail Walking",
+    "description": "Multiple scenic walking trails",
+    "category": "outdoor",
+    "difficulty": "beginner",
+    "coordinates": "1.2490,103.8303",
+    "equipment": "comfortable shoes, hat, water bottle",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_21",
+    "name": "Pasir Ris Skate Park",
+    "description": "Modern skateboard and inline skating park",
+    "category": "urban",
+    "difficulty": "intermediate",
+    "coordinates": "1.3835,103.9558",
+    "equipment": "skateboard or inline skates, safety gear",
+    "image": "https://images.unsplash.com/photo-1535223289827-42f1b9fccb3e?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_22",
+    "name": "Sembawang Eco Trail",
+    "description": "Nature walk through mangrove forest",
+    "category": "outdoor",
+    "difficulty": "beginner",
+    "coordinates": "1.4456,103.8267",
+    "equipment": "walking shoes, binoculars, insect repellent",
+    "image": "https://images.unsplash.com/photo-1542401886-65d27afda266?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_23",
+    "name": "Tanglin Barracks Archery Range",
+    "description": "Professional archery facility",
+    "category": "urban",
+    "difficulty": "intermediate",
+    "coordinates": "1.3149,103.8208",
+    "equipment": "bow, arrows, arm guard",
+    "image": "https://images.unsplash.com/photo-1617348722714-92581e67e5d7?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_24",
+    "name": "Pulau Semakau Beach Volleyball",
+    "description": "Beach volleyball courts with facilities",
+    "category": "water",
+    "difficulty": "intermediate",
+    "coordinates": "1.2214,103.7558",
+    "equipment": "volleyball, athletic wear, sunscreen",
+    "image": "https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=800&h=400&fit=crop"
+  },
+  {
+    "id": "sport_25",
+    "name": "Tampines Quarry Trail",
+    "description": "Scenic trail through nature reserve",
+    "category": "outdoor",
+    "difficulty": "intermediate",
+    "coordinates": "1.3487,103.9458",
+    "equipment": "hiking boots, camera, water",
+    "image": "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=800&h=400&fit=crop"
+  }
+]
