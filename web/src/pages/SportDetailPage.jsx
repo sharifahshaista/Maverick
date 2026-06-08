@@ -136,7 +136,7 @@ const SportDetailPage = () => {
   return (
     <>
       <Helmet>
-        <title>{`${sport.name} - SportVerse`}</title>
+        <title>{`${sport.name} - Maverick`}</title>
         <meta name="description" content={sport.description || `Learn about ${sport.name} and find facilities near you.`} />
       </Helmet>
 

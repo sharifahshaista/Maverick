@@ -68,7 +68,7 @@ const MyJourneyPage = () => {
   return (
     <>
       <Helmet>
-        <title>My Journey - SportVerse</title>
+        <title>My Journey - Maverick</title>
         <meta name="description" content="Track your sports journey and progress." />
       </Helmet>
 

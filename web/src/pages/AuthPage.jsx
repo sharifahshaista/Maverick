@@ -79,8 +79,8 @@ const AuthPage = () => {
   return (
     <>
       <Helmet>
-        <title>Login / Sign Up - SportVerse</title>
-        <meta name="description" content="Join SportVerse to discover and track your sports journey." />
+        <title>Login / Sign Up - Maverick</title>
+        <meta name="description" content="Join Maverick to discover and track your sports journey." />
       </Helmet>
 
       <div className="min-h-screen flex items-center justify-center bg-gradient-to-br from-background via-primary/5 to-accent/5 p-4">
@@ -97,7 +97,7 @@ const AuthPage = () => {
               <Zap className="h-6 w-6 text-white" />
             </div>
             <span className="text-2xl font-bold bg-gradient-primary bg-clip-text text-transparent">
-              SportVerse
+              Maverick
             </span>
           </Link>
 

@@ -1,6 +1,6 @@
-# SportVerse Realtime Data Setup
+# Maverick Realtime Data Setup
 
-This guide explains how to set up and use realtime data in your SportVerse app.
+This guide explains how to set up and use realtime data in your Maverick app.
 
 ## Quick Start
 

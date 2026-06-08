@@ -53,7 +53,7 @@ const FavoritesPage = () => {
   return (
     <>
       <Helmet>
-        <title>My Favorites - SportVerse</title>
+        <title>My Favorites - Maverick</title>
         <meta name="description" content="View and manage your favorite sports." />
       </Helmet>
 

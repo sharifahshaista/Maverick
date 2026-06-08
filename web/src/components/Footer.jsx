@@ -25,7 +25,7 @@ const Footer = () => {
               <div className="w-8 h-8 rounded-lg bg-gradient-primary flex items-center justify-center">
                 <Zap className="h-5 w-5 text-white" />
               </div>
-              <span>SportVerse</span>
+              <span>Maverick</span>
             </Link>
             <p className="text-sm text-secondary-foreground/80 leading-relaxed">
               Discover and explore niche sports that match your adventure level and interests.
@@ -92,7 +92,7 @@ const Footer = () => {
 
         <div className="border-t border-secondary-foreground/10 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-sm text-secondary-foreground/80">
-            © 2026 SportVerse. All rights reserved.
+            © 2026 Maverick. All rights reserved.
           </p>
           
           <div className="flex items-center gap-4">

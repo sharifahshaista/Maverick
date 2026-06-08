@@ -56,8 +56,8 @@ const ProfilePage = () => {
   return (
     <>
       <Helmet>
-        <title>My Profile - SportVerse</title>
-        <meta name="description" content="Manage your SportVerse profile and preferences." />
+        <title>My Profile - Maverick</title>
+        <meta name="description" content="Manage your Maverick profile and preferences." />
       </Helmet>
 
       <div className="min-h-screen flex flex-col">

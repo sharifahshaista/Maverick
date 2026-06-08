@@ -59,7 +59,7 @@ const FacilitiesPage = () => {
   return (
     <>
       <Helmet>
-        <title>Find Facilities - SportVerse</title>
+        <title>Find Facilities - Maverick</title>
         <meta name="description" content="Discover sports facilities near you. Find gyms, parks, water centers, and adventure facilities." />
       </Helmet>
 

@@ -55,7 +55,7 @@ const HomePage = () => {
   return (
     <>
       <Helmet>
-        <title>SportVerse - Discover Your Next Adventure Sport</title>
+        <title>Maverick - Discover Your Next Adventure Sport</title>
         <meta name="description" content="Explore niche and adventure sports tailored to your fitness level. Find facilities, read reviews, and track your journey." />
       </Helmet>
 
@@ -153,7 +153,7 @@ const HomePage = () => {
                 transition={{ duration: 0.5 }}
                 className="text-center mb-12"
               >
-                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-balance">Why choose SportVerse</h2>
+                <h2 className="text-3xl md:text-4xl font-bold mb-4 text-balance">Why choose Maverick</h2>
                 <p className="text-muted-foreground max-w-2xl mx-auto">
                   Your personal guide to discovering and mastering new sports
                 </p>
@@ -260,7 +260,7 @@ const HomePage = () => {
                   Ready to start your adventure?
                 </h2>
                 <p className="text-lg mb-8 max-w-2xl mx-auto opacity-90">
-                  Join SportVerse today and discover sports that match your unique interests and fitness level
+                  Join Maverick today and discover sports that match your unique interests and fitness level
                 </p>
                 <Link to="/auth">
                   <Button size="lg" variant="secondary" className="text-lg px-8 h-14">

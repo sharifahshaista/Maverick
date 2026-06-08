@@ -44,7 +44,7 @@ const SportsCatalogPage = () => {
   return (
     <>
       <Helmet>
-        <title>Explore Sports - SportVerse</title>
+        <title>Explore Sports - Maverick</title>
         <meta name="description" content="Browse our complete catalog of niche and adventure sports. Filter by category, difficulty, and more." />
       </Helmet>
 

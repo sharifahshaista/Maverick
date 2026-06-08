@@ -33,7 +33,7 @@ const Header = () => {
             <div className="w-8 h-8 rounded-lg bg-gradient-primary flex items-center justify-center">
               <Zap className="h-5 w-5 text-white" />
             </div>
-            <span className="bg-gradient-primary bg-clip-text text-transparent">SportVerse</span>
+            <span className="bg-gradient-primary bg-clip-text text-transparent">Maverick</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-6">

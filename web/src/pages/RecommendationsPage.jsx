@@ -63,7 +63,7 @@ const RecommendationsPage = () => {
   return (
     <>
       <Helmet>
-        <title>Recommendations - SportVerse</title>
+        <title>Recommendations - Maverick</title>
         <meta name="description" content="Get personalized sport recommendations based on your profile." />
       </Helmet>
 
